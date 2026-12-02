@@ -1,0 +1,13 @@
+{
+ "n": 1319,
+ "acc": 0.7846853677028052,
+ "format_rate": 0.9977255496588324,
+ "lenient_acc": 0.7846853677028052,
+ "mean_len": 299.5170583775588,
+ "truncated": 0.002274450341167551,
+ "tag": "grpo_dyn_base_s0",
+ "split": "test",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": "../runs/grpo_dyn_base_s0/adapter",
+ "seconds": 44.2
+}

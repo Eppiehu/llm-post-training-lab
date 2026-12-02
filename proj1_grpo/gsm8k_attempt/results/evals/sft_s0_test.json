@@ -1,0 +1,13 @@
+{
+ "n": 1319,
+ "acc": 0.5769522365428355,
+ "format_rate": 0.9984836997725549,
+ "lenient_acc": 0.5769522365428355,
+ "mean_len": 99.21683093252464,
+ "truncated": 0.001516300227445034,
+ "tag": "sft_s0",
+ "split": "test",
+ "model": "../runs/sft_s0/merged",
+ "lora": null,
+ "seconds": 17.9
+}

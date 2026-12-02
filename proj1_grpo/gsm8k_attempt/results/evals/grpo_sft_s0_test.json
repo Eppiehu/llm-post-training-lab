@@ -1,0 +1,13 @@
+{
+ "n": 1319,
+ "acc": 0.66868840030326,
+ "format_rate": 1.0,
+ "lenient_acc": 0.66868840030326,
+ "mean_len": 101.57088703563305,
+ "truncated": 0.0,
+ "tag": "grpo_sft_s0",
+ "split": "test",
+ "model": "../runs/sft_s0/merged",
+ "lora": "../runs/grpo_sft_s0/adapter",
+ "seconds": 20.1
+}

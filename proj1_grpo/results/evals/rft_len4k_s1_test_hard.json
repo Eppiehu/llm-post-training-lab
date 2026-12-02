@@ -1,0 +1,22 @@
+{
+ "n": 500,
+ "acc": 0.066,
+ "format_rate": 0.63,
+ "mean_len": 1648.342,
+ "truncated": 0.364,
+ "fail_types": {
+  "correct": 0.066,
+  "no_answer": 0.006,
+  "truncated": 0.364,
+  "unparsable": 0.004,
+  "wrong_numbers": 0.122,
+  "wrong_value": 0.438
+ },
+ "tag": "rft_len4k_s1",
+ "split": "test_hard",
+ "model": "../runs/rft_s1/merged",
+ "lora": null,
+ "n_samples": 1,
+ "temp": 0.0,
+ "seconds": 119.7
+}

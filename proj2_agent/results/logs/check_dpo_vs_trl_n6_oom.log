@@ -1,0 +1,82 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:07,  5.02it/s]Loading weights:  11%|█         | 38/338 [00:00<00:01, 157.39it/s]Loading weights:  18%|█▊        | 60/338 [00:00<00:02, 101.45it/s]Loading weights:  22%|██▏       | 76/338 [00:00<00:03, 79.72it/s] Loading weights:  26%|██▌       | 88/338 [00:01<00:02, 85.87it/s]Loading weights:  30%|██▉       | 100/338 [00:01<00:03, 77.36it/s]Loading weights:  33%|███▎      | 111/338 [00:01<00:03, 70.49it/s]Loading weights:  36%|███▋      | 123/338 [00:01<00:02, 79.16it/s]Loading weights:  40%|███▉      | 135/338 [00:01<00:02, 87.75it/s]Loading weights:  43%|████▎     | 147/338 [00:01<00:02, 77.77it/s]Loading weights:  49%|████▉     | 165/338 [00:01<00:01, 99.64it/s]Loading weights:  52%|█████▏    | 177/338 [00:02<00:01, 104.15it/s]Loading weights:  56%|█████▌    | 189/338 [00:02<00:01, 107.44it/s]Loading weights:  59%|█████▉    | 201/338 [00:02<00:01, 110.69it/s]Loading weights:  63%|██████▎   | 213/338 [00:02<00:01, 111.58it/s]Loading weights:  67%|██████▋   | 225/338 [00:02<00:01, 90.59it/s] Loading weights:  70%|██████▉   | 236/338 [00:02<00:01, 92.11it/s]Loading weights:  73%|███████▎  | 246/338 [00:02<00:01, 77.43it/s]Loading weights:  75%|███████▌  | 255/338 [00:02<00:01, 79.23it/s]Loading weights:  79%|███████▉  | 267/338 [00:03<00:00, 73.23it/s]Loading weights:  83%|████████▎ | 279/338 [00:03<00:00, 68.09it/s]Loading weights:  88%|████████▊ | 299/338 [00:03<00:00, 94.75it/s]Loading weights:  92%|█████████▏| 310/338 [00:03<00:00, 80.48it/s]Loading weights:  95%|█████████▍| 320/338 [00:03<00:00, 84.07it/s]Loading weights:  98%|█████████▊| 330/338 [00:03<00:00, 72.34it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 86.62it/s]
+[W1116 08:35:16.636889276 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17432576, total: 33794359296).
+[W1116 08:35:17.210856961 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17432576, total: 33794359296).
+Traceback (most recent call last):
+  File "/root/autodl-tmp/proj2/code/check_dpo_vs_trl.py", line 83, in <module>
+    main()
+  File "/root/autodl-tmp/proj2/code/check_dpo_vs_trl.py", line 39, in main
+    mine = seq_logps(model, seqs, tok.pad_token_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/proj2/code/dpo.py", line 37, in seq_logps
+    logits = model(input_ids=ids, attention_mask=att, position_ids=pos, logits_to_keep=K + 1).logits[:, :-1].float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/peft/peft_model.py", line 1007, in forward
+    return self.get_base_model()(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 444, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/utils/output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 380, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/modeling_layers.py", line 111, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 288, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 46, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/activations.py", line 103, in forward
+    return nn.functional.silu(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/torch/nn/functional.py", line 2451, in silu
+    return torch._C._nn.silu(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 338.00 MiB. GPU 0 has a total capacity of 31.47 GiB of which 116.62 MiB is free. Including non-PyTorch memory, this process has 31.35 GiB memory in use. Of the allocated memory 30.97 GiB is allocated by PyTorch, and 90.09 MiB is reserved by PyTorch but unallocated.

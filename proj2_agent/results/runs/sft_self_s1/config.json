@@ -1,0 +1,17 @@
+{
+ "source": "self",
+ "pool": "../evals/base_pool_train.jsonl",
+ "per_task": 2,
+ "seed": 1,
+ "tag": "sft_self_s1",
+ "epochs": 2,
+ "lr": 0.0001,
+ "bs": 16,
+ "micro": 4,
+ "rank": 32,
+ "n_trajectories": 1861,
+ "n_tasks": 1300,
+ "steps": 234,
+ "seconds": 736,
+ "peak_mem_gb": 12.81
+}

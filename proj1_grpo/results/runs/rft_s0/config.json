@@ -1,0 +1,16 @@
+{
+ "pool": "../evals/rft_pool_train.jsonl",
+ "seed": 0,
+ "tag": "rft_s0",
+ "per_q": 2,
+ "epochs": 2,
+ "lr": 0.0001,
+ "bs": 16,
+ "micro": 4,
+ "rank": 32,
+ "n_examples": 2878,
+ "n_questions": 2393,
+ "steps": 360,
+ "seconds": 592,
+ "peak_mem_gb": 12.41
+}

@@ -1,0 +1,22 @@
+{
+ "n": 64000,
+ "acc": 0.051859375,
+ "format_rate": 0.805234375,
+ "mean_len": 100.4098125,
+ "truncated": 0.005234375,
+ "fail_types": {
+  "correct": 0.051859375,
+  "no_answer": 0.189859375,
+  "truncated": 0.00490625,
+  "unparsable": 0.056109375,
+  "wrong_numbers": 0.305390625,
+  "wrong_value": 0.391875
+ },
+ "tag": "rft_pool",
+ "split": "train",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": null,
+ "n_samples": 8,
+ "temp": 1.0,
+ "seconds": 654.3
+}

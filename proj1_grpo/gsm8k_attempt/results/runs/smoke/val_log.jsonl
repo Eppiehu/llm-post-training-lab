@@ -1,0 +1,2 @@
+{"n": 500, "acc": 0.872, "format_rate": 0.998, "lenient_acc": 0.874, "mean_len": 291.106, "truncated": 0.0, "samples": 0, "step": 0}
+{"n": 500, "acc": 0.862, "format_rate": 0.998, "lenient_acc": 0.862, "mean_len": 288.348, "truncated": 0.002, "samples": 1280, "step": 10}

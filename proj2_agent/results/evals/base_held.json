@@ -1,0 +1,41 @@
+{
+ "n_episodes": 1200,
+ "n_tasks": 300,
+ "success": 0.17083333333333334,
+ "any_success": 0.43333333333333335,
+ "mean_steps": 10.930833333333334,
+ "mean_steps_success": 8.039024390243902,
+ "mean_extra_steps_success": 2.824390243902439,
+ "step_fmt_ok": 0.9925287794465197,
+ "fail_types": {
+  "doomed": 0.36333333333333495,
+  "format_error": 0.005,
+  "out_of_steps": 0.4608333333333372,
+  "success": 0.17083333333333317
+ },
+ "by_min_crafts": {
+  "4": {
+   "n": 192,
+   "success": 0.3541666666666667
+  },
+  "5": {
+   "n": 396,
+   "success": 0.11616161616161616
+  },
+  "6": {
+   "n": 464,
+   "success": 0.15086206896551724
+  },
+  "7": {
+   "n": 148,
+   "success": 0.14189189189189189
+  }
+ },
+ "tag": "base",
+ "split": "held",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": null,
+ "runs": 4,
+ "temp": 0.7,
+ "seconds": 34.1
+}

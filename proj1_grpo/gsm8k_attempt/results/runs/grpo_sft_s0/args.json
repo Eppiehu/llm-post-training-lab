@@ -1,0 +1,20 @@
+{
+ "tag": "grpo_sft_s0",
+ "seed": 0,
+ "init": "../runs/sft_s0/merged",
+ "B": 16,
+ "G": 8,
+ "temp": 1.0,
+ "lr": 2e-05,
+ "beta": 0.04,
+ "clip": 0.2,
+ "mb": 32,
+ "micro": 8,
+ "rank": 32,
+ "format_weight": 0.0,
+ "max_tokens": 512,
+ "budget": 19200,
+ "eval_every": 2560,
+ "dynamic": false,
+ "gpu_mem": 0.3
+}

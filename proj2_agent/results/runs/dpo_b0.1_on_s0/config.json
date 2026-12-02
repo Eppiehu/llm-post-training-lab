@@ -1,0 +1,19 @@
+{
+ "init": "../runs/sft_self_s0/merged",
+ "pairs": [
+  "../data/pairs_s0_onpolicy.jsonl"
+ ],
+ "n_pairs": 0,
+ "beta": 0.1,
+ "seed": 0,
+ "tag": "dpo_b0.1_on_s0",
+ "epochs": 1,
+ "lr": 2e-05,
+ "bs": 32,
+ "micro": 4,
+ "rank": 32,
+ "n_pairs_used": 689,
+ "steps": 22,
+ "seconds": 200,
+ "peak_mem_gb": 5.52
+}

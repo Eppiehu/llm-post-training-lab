@@ -1,0 +1,242 @@
+[
+ {
+  "id": "test-107",
+  "gold": "3",
+  "pred": 3.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "ber of 30-minute episodes:**\n   - Each 30-minute episode is 0.5 hours.\n   - Number of 30-minute episodes: \\(\\frac{90 \\text{ minutes}}{30 \\text{ minutes/episode}} = 3 \\text{ episodes}\\).\n\nTherefore, Frankie watched \\(\\boxed{3}\\) 30-minute episodes on Wednesday."
+ },
+ {
+  "id": "test-548",
+  "gold": "100",
+  "pred": 40.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "tal weight loss.\n   \\[\n   \\text{Initial weight} = \\text{Final weight} - \\text{Total weight loss}\n   \\]\n   \\[\n   \\text{Initial weight} = 70 \\text{ pounds} - 30 \\text{ pounds} = 40 \\text{ pounds}\n   \\]\n\nTherefore, Mark's initial weight was \\(\\boxed{40}\\) pounds."
+ },
+ {
+  "id": "test-178",
+  "gold": "122",
+  "pred": 122.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "{Number of crabs Rani has}\n   \\]\n   \\[\n   \\text{Total number of crabs} = 40 + 36 + 46\n   \\]\n\n5. **Perform the addition:**\n   \\[\n   40 + 36 = 76\n   \\]\n   \\[\n   76 + 46 = 122\n   \\]\n\nTherefore, the total number of crabs the three have together is \\(\\boxed{122}\\)."
+ },
+ {
+  "id": "test-834",
+  "gold": "80",
+  "pred": 80.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "rs\n   - Distance: Speed × Time = 8 miles/hour × 6 hours = 48 miles\n\n3. **Total distance:**\n   - Distance of the first part + Distance of the second part = 32 miles + 48 miles = 80 miles\n\nTherefore, the total distance Mason has traveled is \\(\\boxed{80}\\) miles."
+ },
+ {
+  "id": "test-545",
+  "gold": "30",
+  "pred": 30.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "in one week:**\n   - Jeff works 5 days a week.\n   - Therefore, the total distance for the week is:\n     \\[\n     6 \\text{ miles/day} \\times 5 \\text{ days/week} = 30 \\text{ miles/week}\n     \\]\n\nSo, the total number of miles Jeff walks in a week is \\(\\boxed{30}\\)."
+ },
+ {
+  "id": "test-220",
+  "gold": "70",
+  "pred": 70.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "ent:**\n   - Total time = Time spent on crossword puzzles + Time spent on sudoku puzzles\n   - Total time = \\( 30 \\text{ minutes} + 40 \\text{ minutes} = 70 \\text{ minutes} \\).\n\nTherefore, the total time Carmen spent playing these games is \\(\\boxed{70}\\) minutes."
+ },
+ {
+  "id": "test-78",
+  "gold": "6",
+  "pred": 6.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "es:\n- The cost of buying 18 flowers in packages of 3 flowers is $15.\n- The cost of buying 18 flowers in packages of 2 flowers is $9.\n- The savings is \\( 15 - 9 = 6 \\) dollars.\n\nThus, Vincent saves \\(\\boxed{6}\\) dollars by buying 18 flowers at the better price."
+ },
+ {
+  "id": "test-776",
+  "gold": "800",
+  "pred": 800.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "al price:**\n   \\[\n   \\text{Final Price} = \\text{Original Price} - \\text{Discount Amount}\n   \\]\n   Substituting the values:\n   \\[\n   \\text{Final Price} = 1000 - 200 = 800\n   \\]\n\nTherefore, the final price you have to pay after a 20% discount is \\(\\boxed{800}\\)."
+ },
+ {
+  "id": "test-1098",
+  "gold": "30",
+  "pred": 30.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": " \\[\n   \\text{Martha's age} = \\text{Mike's age} - 4 = 24 - 4 = 20\n   \\]\n\n3. **Determine Jeff's age:**\n   Jeff is 10 years older than Martha.\n   \\[\n   \\text{Jeff's age} = \\text{Martha's age} + 10 = 20 + 10 = 30\n   \\]\n\nTherefore, Jeff is \\(\\boxed{30}\\) years old."
+ },
+ {
+  "id": "test-1151",
+  "gold": "50",
+  "pred": 50.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": " divided by the total time.\n   \\[\n   \\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{250 \\text{ miles}}{5 \\text{ hours}} = 50 \\text{ miles per hour}\n   \\]\n\nSo, the average speed Sid was traveling is \\(\\boxed{50}\\) miles per hour."
+ },
+ {
+  "id": "test-680",
+  "gold": "20",
+  "pred": 20.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "r than 700 kg, the elevator will exceed its maximum capacity.\n\n5. **Calculate how much the elevator will exceed its maximum capacity:**\n   - The excess weight is \\(720 - 700 = 20\\) kg.\n\nTherefore, the elevator will exceed its maximum load by \\(\\boxed{20}\\) kg."
+ },
+ {
+  "id": "test-697",
+  "gold": "27",
+  "pred": 27.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": " grand-babies is:\n     \\[\n     9 \\text{ grandchildren} \\times 3 \\text{ great grandbabies per grandchild} = 27 \\text{ great grandbabies}\n     \\]\n\nThus, the total number of great grand-babies Great Grandma Jones will have at the family reunion is \\(\\boxed{27}\\)."
+ },
+ {
+  "id": "test-106",
+  "gold": "72",
+  "pred": 72.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "   - Since there are 3 boxes, we multiply the volume of one inner box by 3.\n\n   \\[\n   \\text{Total inner volume} = 3 \\times 24 \\text{ cubic inches} = 72 \\text{ cubic inches}\n   \\]\n\nTherefore, the total inner volume of all 3 boxes is \\(\\boxed{72}\\) cubic inches."
+ },
+ {
+  "id": "test-326",
+  "gold": "14",
+  "pred": 14.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": " to the third stop. Therefore, we can set up the following equation:\n\\[ x + 6 = 20 \\]\n\nTo find \\( x \\), we subtract 6 from both sides of the equation:\n\\[ x = 20 - 6 \\]\n\\[ x = 14 \\]\n\nSo, the number of people who got on the bus at the terminal is \\(\\boxed{14}\\)."
+ },
+ {
+  "id": "test-276",
+  "gold": "9",
+  "pred": 9.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "t{Remaining cards} = 24 - 15 = 9\n   \\]\n\n7. **Calculate the number of cards with the letter D:**\n   The remaining cards had the letter D.\n   \\[\n   \\text{Number of cards with D} = 9\n   \\]\n\nThus, the number of cards that had the letter D on them is \\(\\boxed{9}\\)."
+ },
+ {
+  "id": "test-690",
+  "gold": "5760",
+  "pred": 5760.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "= 3360 \\text{ coins} \\]\n\n**Step 4: Sum the total number of coins saved by both Rong and Neil.**\n\n\\[ 2400 + 3360 = 5760 \\text{ coins} \\]\n\nTherefore, the total number of coins saved by Rong and Neil ten years after they started their savings is \\(\\boxed{5760}\\)."
+ },
+ {
+  "id": "test-1148",
+  "gold": "9",
+  "pred": 9.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "\\[\n3 \\text{ dozen} = 3 \\times 12 = 36 \\text{ eggs}\n\\]\n\nNext, we need to divide the total number of eggs by the number of children. Chatty has four children, so we divide 36 eggs by 4 children:\n\\[\n36 \\div 4 = 9\n\\]\n\nTherefore, each child receives \\boxed{9} eggs."
+ },
+ {
+  "id": "test-683",
+  "gold": "50",
+  "pred": 100.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "e entire lawn:**\n   - Since the entire lawn is mowed in half the time it takes to mow half the lawn, the time to mow the entire lawn is \\( 50 \\times 2 = 100 \\) minutes.\n\nTherefore, the total time it took Chris to mow the entire lawn is \\(\\boxed{100}\\) minutes."
+ },
+ {
+  "id": "test-502",
+  "gold": "26",
+  "pred": 26.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": " random gifts:**\n   - Cherrie decides to buy 10 more random gifts.\n   - The total number of gifts now is:\n     \\[\n     16 \\text{ gifts} + 10 \\text{ random gifts} = 26 \\text{ gifts}\n     \\]\n\nTherefore, the total number of gifts Cherrie bought is \\(\\boxed{26}\\)."
+ },
+ {
+  "id": "test-335",
+  "gold": "310",
+  "pred": 310.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "d the sugar required for the fudge.\n   \\[\n   \\text{Total sugar} = \\text{Sugar for suckers} + \\text{Sugar for fudge} = 240 \\text{ ounces} + 70 \\text{ ounces} = 310 \\text{ ounces}\n   \\]\n\nTherefore, the total amount of sugar Mason needs is \\(\\boxed{310}\\) ounces."
+ },
+ {
+  "id": "test-3",
+  "gold": "540",
+  "pred": 540.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "n a week is:\n\\[ 60 \\text{ meters/sprint} \\times 3 \\text{ sprints/day} \\times 3 \\text{ days/week} \\]\n\nNow, let's perform the multiplication:\n\\[ 60 \\times 3 = 180 \\]\n\\[ 180 \\times 3 = 540 \\]\n\nSo, the total distance James runs in a week is \\(\\boxed{540}\\) meters."
+ },
+ {
+  "id": "test-893",
+  "gold": "480",
+  "pred": 480.0,
+  "correct": true,
+  "has_boxed": true,
+  "tail": "5 = 40 \\text{ hours} \\]\n\nStep 3: Calculate his weekly earnings.\n\\[ \\text{Weekly earnings} = \\text{New hourly wage} \\times \\text{Total hours per week} = 12 \\times 40 = 480 \\text{ dollars} \\]\n\nTherefore, Mark makes \\(\\boxed{480}\\) dollars a week after the raise."
+ },
+ {
+  "id": "test-693",
+  "gold": "68",
+  "pred": 78.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "ext{ (blue)} + 24 \\text{ (green)} + 12 \\text{ (white)} = 78 \\text{ squares}\n\\]\n\nSince each square is 1 foot by 1 foot, the total area of the comforter is:\n\\[\n78 \\text{ square feet}\n\\]\n\nThus, the total area of Brittany's comforter is \\(\\boxed{78}\\) square feet."
+ },
+ {
+  "id": "test-303",
+  "gold": "1300",
+  "pred": 4500.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "ce per book.\n   - This is given by:\n     \\[\n     135 \\times 20 = 2700\n     \\]\n   - Therefore, the amount earned in the second year is:\n     \\[\n     7200 - 2700 = 4500\n     \\]\n\nThus, the total amount of money Elise earned in the second year is \\(\\boxed{4500}\\)."
+ },
+ {
+  "id": "test-823",
+  "gold": "14",
+  "pred": 18.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "Points:**\n   - Points scored by Sasha in the first game: 14 points.\n   - Points scored by Sasha in the second game: 4 points.\n   - Total points scored by Sasha: \\( 14 + 4 = 18 \\) points.\n\nThus, the total points Sasha scored during both games is \\(\\boxed{18}\\)."
+ },
+ {
+  "id": "test-1303",
+  "gold": "4",
+  "pred": 14.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": " we divide the total number of holes by the number of holes filled per week.\n   - Total weeks to fill all the holes: \\(\\frac{126 \\text{ holes}}{9 \\text{ holes/week}} = 14 \\text{ weeks}\\).\n\nTherefore, it takes Nate \\(\\boxed{14}\\) weeks to fill in all the holes."
+ },
+ {
+  "id": "test-108",
+  "gold": "50",
+  "pred": null,
+  "correct": false,
+  "has_boxed": false,
+  "tail": "5 = 2x + 10 \\).\n\nWe know that after dropping the cookies, he has a total of 110 cookies. So, we can set up the equation:\n\n\\[ 2x + 10 = 110 \\]\n\nNow, let's solve for \\( x \\):\n\n\\[ 2x = 110 - 10 \\]\n\\[ 2x = 100 \\]\n\\[ x = 50 \\]\n\nSo, Henry baked 50 cookies last year."
+ },
+ {
+  "id": "test-157",
+  "gold": "80",
+  "pred": 1300.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "0 = 200\\) yards.\n\nNow, we compare the distances:\n- The distance Blake runs is 1500 yards.\n- The distance Kelly runs is 200 yards.\n- The difference in distance is \\(1500 - 200 = 1300\\) yards.\n\nThus, the winner runs \\(\\boxed{1300}\\) yards farther than the loser."
+ },
+ {
+  "id": "test-1075",
+  "gold": "16",
+  "pred": 0.0,
+  "correct": false,
+  "has_boxed": true,
+  "tail": "ore, she does not receive any change and leaves with no money.\n\n6. **Determine the number of quarters Jenny leaves with:**\n   - Since she does not receive any change, she leaves with 0 quarters.\n\nThus, the number of quarters Jenny leaves with is \\(\\boxed{0}\\)."
+ },
+ {
+  "id": "test-193",
+  "gold": "24",
+  "pred": null,
+  "correct": false,
+  "has_boxed": false,
+  "tail": "s were out than white plastic flamingos at noon, we subtract the number of white flamingos from the number of pink flamingos.\n   - Difference: \\( 36 - 6 = 30 \\)\n\nSo, at noon on Sunday, there were 30 more pink plastic flamingos out than white plastic flamingos."
+ }
+]

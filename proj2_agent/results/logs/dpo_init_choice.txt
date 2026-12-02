@@ -1,0 +1,3 @@
+solver [1.0, 1.0]
+self [0.8525, 0.785]
+DPO 起点数据来源：self（sft_solver 几乎不犯错，没有 on-policy 偏好对）

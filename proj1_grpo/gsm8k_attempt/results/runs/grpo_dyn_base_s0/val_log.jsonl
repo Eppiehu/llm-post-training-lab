@@ -1,0 +1,9 @@
+{"n": 500, "acc": 0.872, "format_rate": 0.998, "lenient_acc": 0.874, "mean_len": 291.106, "truncated": 0.0, "samples": 0, "step": 0}
+{"n": 500, "acc": 0.864, "format_rate": 0.998, "lenient_acc": 0.864, "mean_len": 296.132, "truncated": 0.002, "samples": 2816, "step": 10}
+{"n": 500, "acc": 0.87, "format_rate": 0.998, "lenient_acc": 0.87, "mean_len": 303.85, "truncated": 0.002, "samples": 5120, "step": 17}
+{"n": 500, "acc": 0.858, "format_rate": 0.996, "lenient_acc": 0.858, "mean_len": 310.43, "truncated": 0.004, "samples": 7680, "step": 25}
+{"n": 500, "acc": 0.854, "format_rate": 0.998, "lenient_acc": 0.854, "mean_len": 297.53, "truncated": 0.002, "samples": 10240, "step": 32}
+{"n": 500, "acc": 0.868, "format_rate": 0.998, "lenient_acc": 0.868, "mean_len": 285.094, "truncated": 0.002, "samples": 12928, "step": 39}
+{"n": 500, "acc": 0.864, "format_rate": 1.0, "lenient_acc": 0.864, "mean_len": 287.74, "truncated": 0.0, "samples": 15360, "step": 45}
+{"n": 500, "acc": 0.888, "format_rate": 1.0, "lenient_acc": 0.888, "mean_len": 290.112, "truncated": 0.0, "samples": 18048, "step": 52}
+{"n": 500, "acc": 0.878, "format_rate": 0.998, "lenient_acc": 0.878, "mean_len": 291.806, "truncated": 0.002, "samples": 19200, "step": 55}

@@ -1,0 +1,40 @@
+{
+ "n_episodes": 800,
+ "n_tasks": 200,
+ "success": 0.985,
+ "any_success": 1.0,
+ "mean_steps": 6.1175,
+ "mean_steps_success": 6.025380710659898,
+ "mean_extra_steps_success": 0.44416243654822335,
+ "step_fmt_ok": 0.9995913363302003,
+ "fail_types": {
+  "doomed": 0.012499999999999999,
+  "out_of_steps": 0.0025,
+  "success": 0.9849999999999846
+ },
+ "by_min_crafts": {
+  "4": {
+   "n": 64,
+   "success": 1.0
+  },
+  "5": {
+   "n": 324,
+   "success": 0.9938271604938271
+  },
+  "6": {
+   "n": 288,
+   "success": 0.9791666666666666
+  },
+  "7": {
+   "n": 124,
+   "success": 0.967741935483871
+  }
+ },
+ "tag": "nllonly_all_s1",
+ "split": "val",
+ "model": "../runs/sft_self_s1/merged",
+ "lora": "../runs/nllonly_all_s1/adapter",
+ "runs": 4,
+ "temp": 0.7,
+ "seconds": 14.7
+}

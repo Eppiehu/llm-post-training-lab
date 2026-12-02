@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4585.05it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[W1115 16:09:44.423612612 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2061500416 bytes (free: 162136064, total: 33794359296).
+[W1115 16:12:07.203419681 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2218786816 bytes (free: 1586102272, total: 33794359296).
+/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/peft/utils/save_and_load.py:307: UserWarning: Could not find a config file in Qwen/Qwen2.5-1.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]
+done 872 1013

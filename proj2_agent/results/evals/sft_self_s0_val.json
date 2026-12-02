@@ -1,0 +1,40 @@
+{
+ "n_episodes": 800,
+ "n_tasks": 200,
+ "success": 0.8525,
+ "any_success": 0.965,
+ "mean_steps": 7.5125,
+ "mean_steps_success": 6.780058651026393,
+ "mean_extra_steps_success": 1.217008797653959,
+ "step_fmt_ok": 0.9983361064891847,
+ "fail_types": {
+  "doomed": 0.1400000000000001,
+  "out_of_steps": 0.007500000000000001,
+  "success": 0.8524999999999874
+ },
+ "by_min_crafts": {
+  "4": {
+   "n": 64,
+   "success": 1.0
+  },
+  "5": {
+   "n": 324,
+   "success": 0.8703703703703703
+  },
+  "6": {
+   "n": 288,
+   "success": 0.7777777777777778
+  },
+  "7": {
+   "n": 124,
+   "success": 0.9032258064516129
+  }
+ },
+ "tag": "sft_self_s0",
+ "split": "val",
+ "model": "../runs/sft_self_s0/merged",
+ "lora": null,
+ "runs": 4,
+ "temp": 0.7,
+ "seconds": 13.7
+}

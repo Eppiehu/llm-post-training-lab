@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4622.70it/s]
+DPO 偏好对：3000
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+STEP 10/94 loss 0.6367 acc 0.906 margin 0.119
+STEP 20/94 loss 0.5990 acc 0.938 margin 0.205
+STEP 30/94 loss 0.5946 acc 0.969 margin 0.212
+STEP 40/94 loss 0.5461 acc 1.000 margin 0.328
+STEP 50/94 loss 0.5422 acc 0.969 margin 0.338
+STEP 60/94 loss 0.5412 acc 1.000 margin 0.340
+STEP 70/94 loss 0.5041 acc 1.000 margin 0.434
+STEP 80/94 loss 0.4851 acc 1.000 margin 0.479
+STEP 90/94 loss 0.5284 acc 1.000 margin 0.368
+done 94 822

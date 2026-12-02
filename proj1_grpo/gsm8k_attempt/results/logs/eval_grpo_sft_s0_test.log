@@ -1,0 +1,106 @@
+W1115 20:28:48.246000 18413 site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1115 20:28:48.247000 18413 site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1115 20:28:48.247000 18413 site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584] EngineCore failed to start.
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584] Traceback (most recent call last):
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1555, in run_engine_core
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     return func(*args, **kwargs)
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1232, in __init__
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     super().__init__(
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 150, in __init__
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     return func(*args, **kwargs)
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 120, in __init__
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     self._init_executor()
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 69, in _init_executor
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     self.driver_worker.init_device()
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/worker_base.py", line 365, in init_device
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     self.worker.init_device()  # type: ignore
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     return func(*args, **kwargs)
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 542, in init_device
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     self.requested_memory = request_memory(
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]                             ^^^^^^^^^^^^^^^
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]   File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/utils.py", line 762, in request_memory
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584]     raise ValueError(
+(EngineCore pid=18645) ERROR 11-15 20:29:02 [core.py:1584] ValueError: Free memory on device cuda:0 (5.36/31.47 GiB) on startup is less than desired GPU memory utilization (0.85, 26.75 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+Process EngineCore:
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1588, in run_engine_core
+    raise e
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1555, in run_engine_core
+    engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1232, in __init__
+    super().__init__(
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 150, in __init__
+    self.model_executor = executor_class(vllm_config)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 120, in __init__
+    self._init_executor()
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 69, in _init_executor
+    self.driver_worker.init_device()
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/worker_base.py", line 365, in init_device
+    self.worker.init_device()  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 542, in init_device
+    self.requested_memory = request_memory(
+                            ^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/worker/utils.py", line 762, in request_memory
+    raise ValueError(
+ValueError: Free memory on device cuda:0 (5.36/31.47 GiB) on startup is less than desired GPU memory utilization (0.85, 26.75 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/proj1/code/eval.py", line 75, in <module>
+    main()
+  File "/root/autodl-tmp/proj1/code/eval.py", line 53, in main
+    llm = LLM(a.model, gpu_memory_utilization=a.gpu_mem, max_model_len=2048, seed=0,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/entrypoints/llm.py", line 341, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py", line 191, in from_engine_args
+    return cls(
+           ^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py", line 116, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 129, in make_client
+    return SyncMPClient(
+           ^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 966, in __init__
+    super().__init__(
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 699, in __init__
+    with launch_core_engines(
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 1393, in launch_core_engines
+    wait_for_engine_startup(
+  File "/root/autodl-tmp/miniconda3/envs/grpo/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 1473, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+注: 本日志被一次重复评测(GPU 占用中启动失败)覆盖；grpo_sft_s0 的有效结果见 evals/grpo_sft_s0_test.json(由 pipe_grpo.sh 写入)

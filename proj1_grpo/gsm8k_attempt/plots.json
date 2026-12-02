@@ -1,0 +1,5 @@
+{
+ "fig1_start_point": {"原始模型起点": "grpo_base", "SFT起点": "grpo_sft"},
+ "fig2_dynamic_sampling": {"标准GRPO": "grpo_base", "动态采样(DAPO)": "grpo_dyn_base"},
+ "fig3_group_size": {"G=4": "grpo_G4_base", "G=8": "grpo_base", "G=16": "grpo_G16_base"}
+}

@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<02:46,  2.03it/s]Loading weights:   6%|▌         | 20/338 [00:00<00:07, 43.81it/s]Loading weights:  18%|█▊        | 61/338 [00:00<00:02, 109.82it/s]Loading weights:  23%|██▎       | 78/338 [00:00<00:02, 100.01it/s]Loading weights:  27%|██▋       | 91/338 [00:01<00:02, 104.50it/s]Loading weights:  33%|███▎      | 110/338 [00:01<00:01, 123.54it/s]Loading weights:  37%|███▋      | 125/338 [00:01<00:02, 88.19it/s] Loading weights:  41%|████      | 137/338 [00:01<00:02, 93.73it/s]Loading weights:  44%|████▍     | 149/338 [00:01<00:01, 98.55it/s]Loading weights:  48%|████▊     | 161/338 [00:01<00:02, 85.30it/s]Loading weights:  51%|█████     | 172/338 [00:01<00:01, 90.48it/s]Loading weights:  54%|█████▍    | 183/338 [00:02<00:01, 94.33it/s]Loading weights:  58%|█████▊    | 196/338 [00:02<00:01, 102.89it/s]Loading weights:  62%|██████▏   | 208/338 [00:02<00:01, 84.96it/s] Loading weights:  65%|██████▍   | 219/338 [00:02<00:01, 89.41it/s]Loading weights:  68%|██████▊   | 230/338 [00:02<00:01, 94.38it/s]Loading weights:  71%|███████▏  | 241/338 [00:02<00:01, 80.48it/s]Loading weights:  74%|███████▍  | 250/338 [00:02<00:01, 67.52it/s]Loading weights:  76%|███████▋  | 258/338 [00:03<00:01, 69.88it/s]Loading weights:  79%|███████▉  | 267/338 [00:03<00:00, 74.00it/s]Loading weights:  83%|████████▎ | 279/338 [00:03<00:00, 85.36it/s]Loading weights:  86%|████████▌ | 291/338 [00:03<00:00, 93.51it/s]Loading weights:  90%|████████▉ | 303/338 [00:03<00:00, 80.38it/s]Loading weights:  93%|█████████▎| 313/338 [00:03<00:00, 84.89it/s]Loading weights:  96%|█████████▌| 323/338 [00:03<00:00, 87.19it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 86.88it/s]
+{
+ "n_pairs": 2,
+ "logp_max_abs_diff": 7.486343383789062e-05,
+ "loss_mine": 0.6828291416168213,
+ "loss_trl": 0.6828299760818481,
+ "loss_abs_diff": 8.344650268554688e-07,
+ "grad_max_abs_diff": 5.170702934265137e-05,
+ "grad_max_abs": 0.3515058755874634,
+ "trl_reward_acc": [
+  0.5
+ ]
+}
+ALL OK

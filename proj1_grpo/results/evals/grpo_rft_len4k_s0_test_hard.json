@@ -1,0 +1,20 @@
+{
+ "n": 500,
+ "acc": 0.356,
+ "format_rate": 0.408,
+ "mean_len": 2496.64,
+ "truncated": 0.592,
+ "fail_types": {
+  "correct": 0.356,
+  "truncated": 0.592,
+  "wrong_numbers": 0.008,
+  "wrong_value": 0.044
+ },
+ "tag": "grpo_rft_len4k_s0",
+ "split": "test_hard",
+ "model": "../runs/rft_s0/merged",
+ "lora": "../runs/grpo_rft_s0/adapter",
+ "n_samples": 1,
+ "temp": 0.0,
+ "seconds": 210.7
+}

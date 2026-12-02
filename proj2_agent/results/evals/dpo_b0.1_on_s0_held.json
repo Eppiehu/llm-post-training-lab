@@ -1,0 +1,40 @@
+{
+ "n_episodes": 1200,
+ "n_tasks": 300,
+ "success": 0.7041666666666667,
+ "any_success": 0.9333333333333333,
+ "mean_steps": 8.515833333333333,
+ "mean_steps_success": 7.105325443786982,
+ "mean_extra_steps_success": 1.8,
+ "step_fmt_ok": 0.9995107153341815,
+ "fail_types": {
+  "doomed": 0.15749999999999997,
+  "out_of_steps": 0.1383333333333335,
+  "success": 0.7041666666666762
+ },
+ "by_min_crafts": {
+  "4": {
+   "n": 192,
+   "success": 0.9635416666666666
+  },
+  "5": {
+   "n": 396,
+   "success": 0.7247474747474747
+  },
+  "6": {
+   "n": 464,
+   "success": 0.6530172413793104
+  },
+  "7": {
+   "n": 148,
+   "success": 0.47297297297297297
+  }
+ },
+ "tag": "dpo_b0.1_on_s0",
+ "split": "held",
+ "model": "../runs/sft_self_s0/merged",
+ "lora": "../runs/dpo_b0.1_on_s0/adapter",
+ "runs": 4,
+ "temp": 0.7,
+ "seconds": 30.9
+}

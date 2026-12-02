@@ -1,0 +1,13 @@
+{
+ "n": 500,
+ "acc": 0.87,
+ "format_rate": 0.994,
+ "lenient_acc": 0.876,
+ "mean_len": 291.364,
+ "truncated": 0.0,
+ "tag": "base",
+ "split": "val",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": null,
+ "seconds": 13.9
+}

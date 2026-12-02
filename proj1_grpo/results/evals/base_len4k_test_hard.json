@@ -1,0 +1,22 @@
+{
+ "n": 500,
+ "acc": 0.006,
+ "format_rate": 0.856,
+ "mean_len": 289.202,
+ "truncated": 0.054,
+ "fail_types": {
+  "correct": 0.006,
+  "no_answer": 0.09,
+  "truncated": 0.054,
+  "unparsable": 0.002,
+  "wrong_numbers": 0.13,
+  "wrong_value": 0.718
+ },
+ "tag": "base_len4k",
+ "split": "test_hard",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": null,
+ "n_samples": 1,
+ "temp": 0.0,
+ "seconds": 38.3
+}

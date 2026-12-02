@@ -1,0 +1,20 @@
+{
+ "n": 500,
+ "acc": 0.358,
+ "format_rate": 0.44,
+ "mean_len": 626.624,
+ "truncated": 0.562,
+ "fail_types": {
+  "correct": 0.358,
+  "truncated": 0.56,
+  "wrong_numbers": 0.004,
+  "wrong_value": 0.078
+ },
+ "tag": "grpo_base_s0",
+ "split": "test_hard",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "lora": "../runs/grpo_base_s0/adapter",
+ "n_samples": 1,
+ "temp": 0.0,
+ "seconds": 34.3
+}
